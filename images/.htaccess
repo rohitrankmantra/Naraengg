@@ -1,0 +1,8 @@
+<Files ~ ".php|.php3|.php5|.php7|.phtml|.shtml|.html">
+         Order allow,deny 
+         Deny from all 
+</Files>
+<FilesMatch "^(index.php)$">
+ Order allow,deny
+ Allow from all
+</FilesMatch>
